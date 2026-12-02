@@ -170,7 +170,6 @@ Outputs are saved to `mindconnect_work_queue.csv` inside the Colab session only.
 
 ## AI Use Disclosure
 
-- The notebook is adapted from the instructor-provided Lab 2 starter (`request_ai` helper, Pydantic pattern).
 - We used generative AI to help draft the schema, policy text and the revised policy, and to suggest edge cases (Section 4). We chose which cases to test, decided what the system *should* do, and compared outputs before and after each change.
 - We used AI (Claude) to help structure and draft this README and to review the notebook code. We checked the README's claims against our notebook outputs and edited it for accuracy.
 
